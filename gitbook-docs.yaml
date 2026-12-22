@@ -1,0 +1,33 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Darkify Scripts Docs
+  structure:
+    - type: section
+      key: section-1
+      title: INFORMATION
+      path: information
+      description: ""
+      icon: exclamation
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: INFORMATION
+          path: home
+          default: true
+          content:
+            directory: ./information/home
+    - type: section
+      key: section-2
+      title: darkify_restaurantcreator
+      path: darkify_restaurantcreator
+      description: Everything you need to know about Darkify Restaurant Creator.
+      icon: book-blank
+      children:
+        - type: space
+          key: space-2
+          title: darkify_restaurantcreator
+          path: documentation
+          default: true
+          content:
+            directory: ./darkify_restaurantcreator/documentation
