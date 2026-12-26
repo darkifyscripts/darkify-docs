@@ -5,10 +5,10 @@ icon: utensils
 
 # darkify\_restaurantcreator
 
-A complete restaurant job for ESX. Your kitchens, your recipes, built in game.
+A complete restaurant job for ESX, QBCore, Qbox and ox\_core. Your kitchens, your recipes, built in game.
 
 {% hint style="info" %}
-**At a glance:** Resource `darkify_restaurantcreator` · Built for **ESX** · Admin panel `/restaurantcreator`
+**At a glance:** Resource `darkify_restaurantcreator` · Built for **ESX, QBCore, Qbox and ox\_core** · Admin panel `/restaurantcreator`
 {% endhint %}
 
 Create as many restaurants as you like, each with its own job, zones, menu and props. Changes are live for every player, with no restart and no coding.
@@ -28,10 +28,10 @@ Create as many restaurants as you like, each with its own job, zones, menu and p
 
 ### What you need
 
-* es\_extended
+* One framework: es\_extended, qb-core, qbx\_core or ox\_core (detected automatically)
 * ox\_lib
 * ox\_target
-* ox\_inventory
+* ox\_inventory, or qb-inventory on QBCore
 * oxmysql
 
 ### Start here
